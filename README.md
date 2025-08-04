@@ -1,71 +1,62 @@
-📌 Visão Geral
+# 📌 Visão Geral
+
 Este projeto tem como objetivo analisar e visualizar padrões de mobilidade urbana na cidade de São Paulo, utilizando dados de transporte público, tráfego e outras fontes relevantes. O projeto busca identificar:
 
-Padrões de deslocamento diário
+- Padrões de deslocamento diário
+- Áreas com maior concentração de tráfego
+- Horários de pico
+- Correlações entre diferentes modais de transporte
+- Possíveis gargalos na mobilidade urbana
 
-Áreas com maior concentração de tráfego
+## 📊 Fontes de Dados
 
-Horários de pico
-
-Correlações entre diferentes modais de transporte
-
-Possíveis gargalos na mobilidade urbana
-
-📊 Fontes de Dados
 O projeto utiliza dados de várias fontes públicas, incluindo:
 
-SPTrans
+- SPTrans
+- CET - Companhia de Engenharia de Tráfego
+- GeoSampa
+- OpenStreetMap
 
-CET - Companhia de Engenharia de Tráfego
+## 🛠️ Tecnologias Utilizadas
 
-GeoSampa
+- Python 3
+- Pandas
+- GeoPandas
+- Matplotlib/Seaborn
+- Folium/Leaflet
+- Jupyter Notebook
 
-OpenStreetMap
-
-🛠️ Tecnologias Utilizadas
-Python 3
-
-Pandas
-
-GeoPandas
-
-Matplotlib/Seaborn
-
-Folium/Leaflet
-
-Jupyter Notebook
-
-📂 Estrutura do Projeto
-text
+## 📂 Estrutura do Projeto
 sp-urban-mobility-analysis/
-├── data/                    # Dados brutos e processados
-│   ├── raw/                 # Dados originais
-│   └── processed/           # Dados tratados
-├── notebooks/               # Jupyter notebooks com análises
-├── scripts/                 # Scripts Python para processamento
-├── outputs/                 # Resultados (gráficos, mapas, etc.)
-├── docs/                    # Documentação adicional
-└── README.md                # Este arquivo
-🚀 Como Usar
-Clone o repositório:
+├── data/ # Dados brutos e processados
+│ ├── raw/ # Dados originais
+│ └── processed/ # Dados tratados
+├── notebooks/ # Jupyter notebooks com análises
+├── scripts/ # Scripts Python para processamento
+├── outputs/ # Resultados (gráficos, mapas, etc.)
+├── docs/ # Documentação adicional
+└── README.md # Este arquivo
 
-bash
+
+## 🚀 Como Usar
+
+1. Clone o repositório:
+
+```bash
 git clone https://github.com/seu-usuario/sp-urban-mobility-analysis.git
 cd sp-urban-mobility-analysis
-Crie um ambiente virtual (recomendado):
 
-bash
+Crie um ambiente virtual (recomendado):
 python -m venv venv
 source venv/bin/activate  # Linux/Mac
-venv\Scripts\activate     # Windows
+venv\Scripts\activate    # Windows
+
 Instale as dependências:
-
-bash
 pip install -r requirements.txt
-Execute os Jupyter Notebooks:
 
-bash
+Execute os Jupyter Notebooks:
 jupyter notebook
+
 🤝 Contribuição
 Contribuições são bem-vindas! Siga estes passos:
 

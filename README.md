@@ -1,119 +1,51 @@
 # São Paulo Urban Mobility
 
-## Project overview
+**Mobilidade urbana em São Paulo**
 
-Travel patterns, transit and traffic in São Paulo.
+Roberto Cunha · Data Science & Applied Research
 
-## Research or development question
-
-How do travel patterns vary by location and time?
-
-## Objectives and proposed methodology
-
-Integrate transport and traffic indicators and assess spatial and temporal coverage.
-
-## Data and evidence
-
-Source versions, access conditions, variable definitions and provenance must be recorded before analytical claims are made.
-
-## Repository structure
-
-The local laboratory baseline reserves `data/`, `src/`, `notebooks/`, `scripts/`, `tests/`, `docs/` and `reports/`. Existing project-specific directories may coexist. Empty directories may not appear in Git.
-
-## Reproducibility and limitations
-
-Execution instructions, dependencies, data availability and validation results require confirmation against the selected code revision. No new results or verified execution are claimed by this documentation update.
-
-## Project status
-
-Documented project scope — implementation and reproducibility not independently verified in this editorial pass.
-
-## Licensing
-
-Consult the applicable repository license and third-party data terms; this README grants no additional rights.
+[English](#english) · [Português](#português) · [Portfolio / Portfólio](https://github.com/rhccarmo21)
 
 ---
 
-## Historical project documentation
+## English
 
-The following material reproduces the previously published README in its original language. It records historical project descriptions, methods, reported results and execution instructions, not a new validation. Where it conflicts with the current overview, the discrepancy remains open for project-level review. Historical claims, links, commands and dependencies have not been independently verified.
+> **Project status:** Documented scope · implementation and reproduction pending verification.
 
-# 📌 Visão Geral
+### Research or development question
 
-Este projeto tem como objetivo analisar e visualizar padrões de mobilidade urbana na cidade de São Paulo, utilizando dados de transporte público, tráfego e outras fontes relevantes. O projeto busca identificar:
+How do travel patterns vary by location and time?
 
-- Padrões de deslocamento diário
-- Áreas com maior concentração de tráfego
-- Horários de pico
-- Correlações entre diferentes modais de transporte
-- Possíveis gargalos na mobilidade urbana
+### Proposed analytical approach
 
-## 📊 Fontes de Dados
+Integrate transport and traffic indicators and assess spatial and temporal coverage.
 
-O projeto utiliza dados de várias fontes públicas, incluindo:
+### Evidence and reproducibility
 
-- SPTrans
-- CET - Companhia de Engenharia de Tráfego
-- GeoSampa
-- OpenStreetMap
+Before reporting findings, document the exact data sources, versions, definitions, access conditions and transformations. Confirm the actual repository contents, dependencies and execution commands against the selected revision; record validation results and limitations. This README does not certify implementation, execution or scientific results.
 
-## 🛠️ Tecnologias Utilizadas
+### Authorship and reuse
 
-- Python 3
-- Pandas
-- GeoPandas
-- Matplotlib/Seaborn
-- Folium/Leaflet
-- Jupyter Notebook
+Documentation refined with AI assistance for Roberto Cunha's portfolio. Consult the applicable repository license and third-party terms; this document grants no additional rights. Earlier documentation is preserved in the Git history. Historical claims and commands have not been independently verified.
 
-## 📂 Estrutura do Projeto
-sp-urban-mobility-analysis/
-├── data/ # Dados brutos e processados
-│ ├── raw/ # Dados originais
-│ └── processed/ # Dados tratados
-├── notebooks/ # Jupyter notebooks com análises
-├── scripts/ # Scripts Python para processamento
-├── outputs/ # Resultados (gráficos, mapas, etc.)
-├── docs/ # Documentação adicional
-└── README.md # Este arquivo
+---
 
+## Português
 
-## 🚀 Como Usar
+> **Situação do projeto:** Escopo documentado · implementação e reprodução pendentes de verificação.
 
-1. Clone o repositório:
+### Pergunta de pesquisa ou desenvolvimento
 
-```bash
-git clone https://github.com/seu-usuario/sp-urban-mobility-analysis.git
-cd sp-urban-mobility-analysis
+Como padrões de deslocamento variam por local e horário?
 
-Crie um ambiente virtual (recomendado):
-python -m venv venv
-source venv/bin/activate  # Linux/Mac
-venv\Scripts\activate    # Windows
+### Abordagem analítica proposta
 
-Instale as dependências:
-pip install -r requirements.txt
+Integrar indicadores de transporte e tráfego e avaliar cobertura espacial e temporal.
 
-Execute os Jupyter Notebooks:
-jupyter notebook
+### Evidências e reprodutibilidade
 
-🤝 Contribuição
-Contribuições são bem-vindas! Siga estes passos:
+Antes de apresentar resultados, documentar as fontes exatas, versões, definições, condições de acesso e transformações dos dados. Confirmar o conteúdo efetivo do repositório, as dependências e os comandos de execução na revisão selecionada; registrar resultados de validação e limitações. Este README não certifica implementação, execução ou resultados científicos.
 
-Faça um fork do projeto
+### Autoria e reutilização
 
-Crie sua branch (git checkout -b feature/sua-feature)
-
-Commit suas mudanças (git commit -m 'Adiciona nova feature')
-
-Push para a branch (git push origin feature/sua-feature)
-
-Abra um Pull Request
-
-📄 Licença
-Este projeto está licenciado sob a licença MIT - veja o arquivo LICENSE para detalhes.
-
-✉️ Contato
-Seu Nome - @seu_twitter - seu-email@exemplo.com
-
-Link do Projeto: https://github.com/seu-usuario/sp-urban-mobility-analysis
+Documentação aperfeiçoada com assistência de IA para o portfólio de Roberto Cunha. Consultar a licença aplicável ao repositório e os termos de terceiros; este documento não concede direitos adicionais. A documentação anterior permanece no histórico do Git. Alegações e comandos históricos não foram verificados de forma independente.
